@@ -294,6 +294,6 @@ using logging_exception_policy = exception_policy&lt;
 
     <para><ulink
     url="../../include/boost/safe_numerics/exception_policies.hpp"><code>#include
-    &lt;boost/numeric/safe_numerics/exception_policies.hpp&gt;</code></ulink></para>
+    &lt;boost/safe_numerics/exception_policies.hpp&gt;</code></ulink></para>
   </section>
 </section>

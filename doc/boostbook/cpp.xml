@@ -131,7 +131,7 @@
     <title>Header</title>
 
     <para><code><ulink
-    url="../../include/boost/safe_numerics/cpp.hpp"><code>#include
-    &lt;boost/numeric/safe_numerics/cpp.hpp&gt; </code></ulink></code></para>
+    url="../../../include/boost/safe_numerics/cpp.hpp"><code>#include
+    &lt;boost/safe_numerics/cpp.hpp&gt; </code></ulink></code></para>
   </section>
 </section>

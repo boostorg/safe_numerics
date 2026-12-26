@@ -78,7 +78,7 @@ assert(safe_compare::less_than(x, y)); // OK</programlisting>
 
     <para><ulink
     url="../../include/boost/safe_numerics/safe_compare.hpp"><code>#include
-    &lt;boost/numeric/safe_numerics/safe_compare.hpp&gt;
+    &lt;boost/safe_numerics/safe_compare.hpp&gt;
     </code></ulink></para>
   </section>
 </section>

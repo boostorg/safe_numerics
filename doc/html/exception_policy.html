@@ -125,12 +125,12 @@
 <div class="section">
 <div class="titlepage"><div><div><h5 class="title">
 <a name="idm462684931440"></a>Example of use</h5></div></div></div>
-<pre class="programlisting"><span class="preprocessor">#include</span> <span class="special">&lt;</span><span class="identifier">boost</span><span class="special">/</span><span class="identifier">safe_numerics</span><span class="special">/</span><span class="identifier">exception_policies</span><span class="special">.</span><span class="identifier">hpp</span><span class="string">"
+<pre class="programlisting"><span class="preprocessor">#include</span> <span class="special">&lt;</span><span class="identifier">boost</span><span class="special">/</span><span class="identifier">safe_numerics</span><span class="special">/</span><span class="identifier">exception_policies</span><span class="special">.</span><span class="identifier">hpp</span><span class="special">&gt;</span>
 
-dispatch&lt;boost::numeric::loose_exception_policy&gt;(
-    boost::numeric::safe_numerics_error::positive_overflow_error, 
-    "</span><span class="identifier">operation</span> <span class="identifier">resulted</span> <span class="identifier">in</span> <span class="identifier">overflow</span><span class="string">"
-);</span></pre>
+<span class="identifier">dispatch</span><span class="special">&lt;</span><span class="identifier">boost</span><span class="special">::</span><span class="identifier">numeric</span><span class="special">::</span><span class="identifier">loose_exception_policy</span><span class="special">&gt;</span><span class="special">(</span>
+    <span class="identifier">boost</span><span class="special">::</span><span class="identifier">numeric</span><span class="special">::</span><span class="identifier">safe_numerics_error</span><span class="special">::</span><span class="identifier">positive_overflow_error</span><span class="special">,</span>
+    <span class="string">"operation resulted in overflow"</span>
+<span class="special">)</span><span class="special">;</span></pre>
 </div>
 </div>
 <div class="section">
@@ -178,7 +178,7 @@ dispatch&lt;boost::numeric::loose_exception_policy&gt;(
 <div class="titlepage"><div><div><h4 class="title">
 <a name="idm462684892144"></a>Header</h4></div></div></div>
 <p><a href="../../include/boost/safe_numerics/concept/exception_policy.hpp" target="_top"><code class="computeroutput">#include
-    &lt;boost/safe_numerics/concepts/exception_policy.hpp&gt;
+    &lt;boost/safe_numerics/concept/exception_policy.hpp&gt;
     </code></a></p>
 </div>
 </div>

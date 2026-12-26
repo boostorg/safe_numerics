@@ -4,8 +4,8 @@
 // accompanying file LICENSE_1_0.txt or copy at
 // http://www.boost.org/LICENSE_1_0.txt)
 
-#include <boost/safe_numerics/safe_integer.hpp>
 #include <boost/safe_numerics/native.hpp>
+#include <boost/safe_numerics/safe_integer.hpp>
 
 #include "test_add_native_results.hpp"
 

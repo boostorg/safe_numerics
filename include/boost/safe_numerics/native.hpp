@@ -10,6 +10,8 @@
 #include <type_traits>
 #include <limits>
 
+#include "safe_common.hpp"
+
 // policy which creates results types and values equal to that of C++ promotions.
 // When used in conjunction with a desired exception policy, traps errors but
 // does not otherwise alter the results produced by the program using it.

@@ -389,7 +389,7 @@
     <programlisting>#include &lt;iostream&gt;
 #include &lt;cstdint&gt;
 #include &lt;cassert&gt;
-#include &lt;boost/numeric/safe_numerics/interval.hpp&gt;
+#include &lt;boost/safe_numerics/interval.hpp&gt;
 
 int main(){
     std::cout &lt;&lt; "test1" &lt;&lt; std::endl;
@@ -409,6 +409,6 @@ int main(){
 
     <para><ulink
     url="../../include/boost/safe_numerics/interval.hpp"><code>#include
-    &lt;boost/numeric/safe_numerics/interval.hpp&gt;</code></ulink></para>
+    &lt;boost/safe_numerics/interval.hpp&gt;</code></ulink></para>
   </section>
 </section>
