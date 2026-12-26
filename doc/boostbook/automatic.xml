@@ -107,7 +107,7 @@
 #include &lt;boost/safe_numerics/automatic.hpp&gt;
  
 int main(){
-    using namespace boost::numeric;
+    using namespace boost::safe_numerics;
     // use automatic promotion policy where C++ standard arithmetic 
     // might lead to incorrect results
     using safe_t = safe&lt;std::int8_t, automatic&gt;;
@@ -125,7 +125,7 @@ int main(){
     <title>Header</title>
 
     <para><code><ulink
-    url="../../include/boost/safe_numerics/automatic.hpp"><code>#include
+    url="../../../include/boost/safe_numerics/automatic.hpp"><code>#include
     &lt;boost/safe_numerics/automatic.hpp&gt; </code></ulink></code></para>
   </section>
 </section>

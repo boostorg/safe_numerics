@@ -204,6 +204,6 @@
 
     <para><filename><ulink
     url="../../include/boost/safe_numerics/safe_integer_range.hpp">#include
-    &lt;boost/numeric/safe_numerics/safe_range.hpp&gt;</ulink></filename></para>
+    &lt;boost/safe_numerics/safe_integer_range.hpp&gt;</ulink></filename></para>
   </section>
 </section>

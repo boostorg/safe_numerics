@@ -280,8 +280,8 @@
               <programlisting>#ifdef TEST
 // using C++ on test platform
 #include  &lt;cstdint&gt;
-#include &lt;boost/numeric/safe_numerics/safe_integer.hpp&gt;
-#include &lt;cpp.hpp&gt;
+#include &lt;boost/safe_numerics/safe_integer.hpp&gt;
+#include &lt;boost/safe_numerics/cpp.hpp&gt;
 using pic16_promotion = boost::numeric::cpp&lt;
     8,  // char
     8,  // short

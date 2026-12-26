@@ -272,7 +272,7 @@
     <title>Header</title>
 
     <para><ulink
-    url="../../include/boost/safe_numerics/concept/numeric.hpp"><code>#include
-    &lt;boost/safe_numerics/concepts/integer.hpp&gt; </code></ulink></para>
+    url="../../include/boost/safe_numerics/concept/integer.hpp"><code>#include
+    &lt;boost/safe_numerics/concept/integer.hpp&gt; </code></ulink></para>
   </section>
 </section>
